@@ -1,3 +1,8 @@
+---
+tags:
+date: 10-12-2026
+---
+
 ## Resumo
 
 Um grupo de cinco desconhecidos viajam juntos num barco em direção a [[Waterdeep]] quando, ao passarem no [[Estreito de Orlumbor]], viram o barco atacado por um Plesiossauros, forçando o capitão a atracar numa pequena enseada perto de aldeia piscatória da [[Greyhook]].
