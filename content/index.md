@@ -33,6 +33,6 @@ _[[Sharn]], [[Eberron]]_
 # Registos pessoais
 ## Aventuras
 
-- [[Session 0 - Prólogo]]
+- [[Session 0 - Prólogo 11-12-2026]]
 
 
