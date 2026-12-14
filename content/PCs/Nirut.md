@@ -1,3 +1,5 @@
+![[Nirut.png]]
+
 Nirut é um [[Human|humano]] de elevada estatura, aproximadamente 1,90 metros, de pele morena, cabelos escuros e olhos azuis. Apresenta uma constituição física robusta, enverga uma armadura de malha e transporta consigo uma glaive e vários dardos de arremesso.
 
 É um dos indivíduos que constituem o grupo que denominei [[Os cinco anómalos]].
