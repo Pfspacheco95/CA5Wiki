@@ -110,7 +110,9 @@ export function pageResources(
     }
   })
 
-  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
+  const buildVersion = process.env.GITHUB_SHA ?? "local"
+  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json") + `?v=${buildVersion}`
+
   // static/contentIndex.json is emitted by the content-index plugin, which may be disabled.
   // Resolve to an empty index instead of rejecting so consumers (search, explorer, graph, …)
   // degrade gracefully rather than throwing uncaught errors on every page.
