@@ -8,7 +8,7 @@ Gond é a divindade da invenção, da engenharia, da construção e do trabalho 
 
 Gond é venerado por inventores, ferreiros, engenheiros e artífices. Os seus seguidores procuram desenvolver novos mecanismos e aperfeiçoar os existentes.
 
-O seu culto possui uma presença particularmente relevante em [[Baldur's Gate]] e [[Lantan]].
+O seu culto possui uma presença particularmente relevante em [[Baldurs Gate]] e [[Lantan]].
 
 > De todas as divindades de Toril, Gond é provavelmente aquela cujos princípios mais se aproximam da minha atividade profissional.
 >

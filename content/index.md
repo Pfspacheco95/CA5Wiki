@@ -10,7 +10,7 @@ title: Chronicles of the Anomalous Five
 Durante décadas dediquei os meus estudos à cartografia do multiverso e ao desenvolvimento de instrumentos capazes de observar mundos para além de [[Eberron]]. Recentemente, porém, uma das minhas invenções começou a manifestar um comportamento que escapa por completo à minha compreensão.
 
 Os primeiros sinais de uma anomalia foram detetados em [[Toril]], no preciso momento em que uma jovem viajante [[Air Genasi]] embarcou em [[Calimport]]. Inicialmente ténues, estes sinais intensificaram-se progressivamente à medida que outros viajantes embarcaram.
-Considerando [[Calimport]] como ground zero, a intensidade aumentou em [[Zazesspur]] com a entrada de uma [[Human|humana]] cega, posteriormente em [[Port Kir]] com a entrada de um [[elf|elfo]], seguido da entrada de [[Human|humano]]  em [[Goldspires]] e atingindo uma intensidade sem precedentes com a chegada do quinto indivíduo, um [[Canisar]] em [[Baldur's Gate]].
+Considerando [[Calimport]] como ground zero, a intensidade aumentou em [[Zazesspur]] com a entrada de uma [[Human|humana]] cega, posteriormente em [[Port Kir]] com a entrada de um [[elf|elfo]], seguido da entrada de [[Human|humano]]  em [[Goldspires]] e atingindo uma intensidade sem precedentes com a chegada do quinto indivíduo, um [[Canisar]] em [[Baldurs Gate]].
 
 Desde então, os meus instrumentos parecem determinados a acompanhar os movimentos deste peculiar grupo de aventureiros.
 

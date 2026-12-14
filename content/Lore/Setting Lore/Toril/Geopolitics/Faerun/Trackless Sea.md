@@ -26,7 +26,7 @@ Entre os principais territórios insulares do Trackless Sea e dos mares adjacent
 
 O Trackless Sea constitui uma importante via de comunicação entre as civilizações ocidentais e orientais do oceano.
 
-Cidades portuárias como [[Waterdeep]], [[Baldur's Gate]], [[Calimport]] e [[Swanport]] beneficiam das rotas comerciais estabelecidas através destas águas.
+Cidades portuárias como [[Waterdeep]], [[Baldurs Gate]], [[Calimport]] e [[Swanport]] beneficiam das rotas comerciais estabelecidas através destas águas.
 
 A navegação permanece, contudo, condicionada por tempestades, pirataria, criaturas marinhas e pela reduzida qualidade da documentação cartográfica de determinadas regiões.
 

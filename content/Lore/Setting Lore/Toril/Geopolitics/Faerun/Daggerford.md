@@ -22,7 +22,7 @@ A cidade integra a [[Lords' Alliance]] e mantém uma milícia constituída em gr
 
 Daggerford constitui um importante ponto de transição entre o transporte fluvial e terrestre de mercadorias.
 
-A cidade beneficia também da atividade agrícola das comunidades circundantes e da passagem frequente de caravanas comerciais entre [[Waterdeep]] e [[Baldur's Gate]].
+A cidade beneficia também da atividade agrícola das comunidades circundantes e da passagem frequente de caravanas comerciais entre [[Waterdeep]] e [[Baldurs Gate|Baldur's Gate]].
 
 ## Locais de interesse
 
@@ -30,5 +30,5 @@ A cidade beneficia também da atividade agrícola das comunidades circundantes e
 - **[[Tyndal Bridge]]** — Ponte sobre o rio Delimbiyr, batizada em homenagem ao herói fundador.
 - **[[Lady Luck Tavern]]** — Taberna frequentada por aventureiros e devotos de [[Tymora]].
 - **[[River Shining Tavern]]** — Estabelecimento frequentado por mercadores e indivíduos de maiores posses.
-- **[[Sword Coast Traders' Bank]]** — Instituição financeira que permite a transferência de fundos entre Daggerford, Waterdeep e Baldur's Gate.
+- **[[Sword Coast Traders' Bank]]** — Instituição financeira que permite a transferência de fundos entre Daggerford, Waterdeep e [[Baldurs Gate|Baldur's Gate]].
 - **[[Fairfortune Hall]]** — Santuário dedicado a Tymora.

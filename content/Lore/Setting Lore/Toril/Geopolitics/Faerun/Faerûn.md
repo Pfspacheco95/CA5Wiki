@@ -9,7 +9,7 @@ O continente alberga uma extraordinária diversidade de povos, culturas, sistema
 Entre as principais regiões geográficas de Faerûn encontram-se:
 
 - **[[The North]]** — Região de extensas florestas, cadeias montanhosas e territórios selvagens.
-- **[[Sword Coast]]** — Costa ocidental do continente, onde se encontram importantes cidades como [[Waterdeep]], [[Neverwinter]] e [[Baldur's Gate]].
+- **[[Sword Coast]]** — Costa ocidental do continente, onde se encontram importantes cidades como [[Waterdeep]], [[Neverwinter]] e [[Baldurs Gate|Baldur's Gate]].
 - **[[Western Heartlands]]** — Região de planícies, pequenas povoações e importantes rotas comerciais terrestres.
 - **[[Anauroch]]** — Vasto deserto associado à queda do antigo império de [[Netheril]].
 - **[[Sea of Fallen Stars]]** — Mar interior em torno do qual se estabeleceram numerosas civilizações.

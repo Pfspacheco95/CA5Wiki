@@ -1,3 +1,8 @@
+---
+aliases:
+  - Baldur's Gate
+title: Baldur's Gate
+---
 *Gate of the [[Sword Coast]]*
 
 Baldur's Gate é uma das maiores e mais influentes cidades portuárias de [[Faerûn]], situada junto à foz do rio [[River Chionthar|Chionthar]], na [[Sword Coast]].
